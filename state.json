@@ -4,7 +4,9 @@
   "Lok Sabha|2026-11-28|Bulletin-II|https://sansad.in/getFile/dms/fetch/98915500-0c67-4819-985a-7c8d7544dea4?source=dsp2",
   "Lok Sabha|2026-11-30|List Of Business|https://sansad.in/getFile/dms/fetch/78601f49-564c-420d-900e-93c18097322a?source=dsp2",
   "Lok Sabha|2026-11-30|Papers To Be Laid|https://sansad.in/getFile/dms/fetch/d464885d-6368-4bdd-bebc-8e910a4335df?source=dsp2",
-  "Lok Sabha|2026-11-30|Revised List of Business|https://sansad.in/getFile/dms/fetch/84201b08-4779-49fd-a7e2-1cb40111a63c?source=dsp2"
+  "Lok Sabha|2026-11-30|Revised List of Business|https://sansad.in/getFile/dms/fetch/84201b08-4779-49fd-a7e2-1cb40111a63c?source=dsp2",
+  "Lok Sabha|2026-12-04|Bulletin-II|https://sansad.in/getFile/dms/fetch/e8cf4d32-9ca8-4678-8d0b-15a6bbc00745?source=dsp2",
+  "Rajya Sabha|2026-12-04|Bulletin Part-II|https://sansad.in/getFile/dms/fetch/b4798a2b-595b-4ede-b5da-c1864f923975?source=dsp2rs"
  ],
  "bills": {
   "107/2026": [
@@ -400,5 +402,5 @@
    "off_seen": 0
   }
  },
- "last_msg_ts": 1796352268.8647904
+ "last_msg_ts": 1796391836.559797
 }
