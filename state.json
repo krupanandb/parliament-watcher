@@ -1,10 +1,8 @@
 {
  "sitting_alerted": "2026-08-13",
  "seen_docs": [
-  "Lok Sabha|2026-12-04|Bulletin-II|https://sansad.in/getFile/dms/fetch/e8cf4d32-9ca8-4678-8d0b-15a6bbc00745?source=dsp2",
   "Lok Sabha|2026-12-08|Bulletin-II|https://sansad.in/getFile/dms/fetch/54683ab7-017c-4021-9629-0d62ae458e38?source=dsp2",
   "Lok Sabha|2026-12-09|Bulletin-II|https://sansad.in/getFile/dms/fetch/256a7cd8-11e8-4064-80a2-10e2bef598ac?source=dsp2",
-  "Rajya Sabha|2026-12-04|Bulletin Part-II|https://sansad.in/getFile/dms/fetch/b4798a2b-595b-4ede-b5da-c1864f923975?source=dsp2rs",
   "Rajya Sabha|2026-12-08|Bulletin Part-II|https://sansad.in/getFile/dms/fetch/e7da074e-56ca-49a8-b55b-99fb16c9814f?source=dsp2rs",
   "Rajya Sabha|2026-12-09|Bulletin Part-II|https://sansad.in/getFile/dms/fetch/22cc5e34-ab70-481f-aa1a-46e58d215836?source=dsp2rs"
  ],
@@ -187,7 +185,7 @@
  "session_info": {
   "loksabha": 18,
   "session": 14,
-  "checked": "2026-12-10"
+  "checked": "2026-12-12"
  },
  "seen_debate_dates": [],
  "seen_rs_updates": [
