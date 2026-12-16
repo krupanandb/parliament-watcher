@@ -1,10 +1,8 @@
 {
  "sitting_alerted": "2026-08-13",
  "seen_docs": [
-  "Lok Sabha|2026-12-08|Bulletin-II|https://sansad.in/getFile/dms/fetch/54683ab7-017c-4021-9629-0d62ae458e38?source=dsp2",
   "Lok Sabha|2026-12-09|Bulletin-II|https://sansad.in/getFile/dms/fetch/256a7cd8-11e8-4064-80a2-10e2bef598ac?source=dsp2",
   "Lok Sabha|2026-12-15|Bulletin-II|https://sansad.in/getFile/dms/fetch/250517c3-9c40-4a7b-b9ca-71a31fffb8f4?source=dsp2",
-  "Rajya Sabha|2026-12-08|Bulletin Part-II|https://sansad.in/getFile/dms/fetch/e7da074e-56ca-49a8-b55b-99fb16c9814f?source=dsp2rs",
   "Rajya Sabha|2026-12-09|Bulletin Part-II|https://sansad.in/getFile/dms/fetch/22cc5e34-ab70-481f-aa1a-46e58d215836?source=dsp2rs"
  ],
  "bills": {
@@ -172,21 +170,24 @@
   ],
   "158/2026": [
    "||||",
-   "Passed|2026-12-01 00:00:00.0|||"
+   "Passed|2026-12-01 00:00:00.0|||",
+   "Passed|2026-12-01 00:00:00.0|2026-12-03 00:00:00.0|12/12/2026|"
   ],
   "159/2026": [
    "||||",
-   "Passed|2026-12-01 00:00:00.0|||"
+   "Passed|2026-12-01 00:00:00.0|||",
+   "Passed|2026-12-01 00:00:00.0|2026-12-03 00:00:00.0|12/12/2026|"
   ],
   "160/2026": [
    "||||",
-   "Passed|2026-12-01 00:00:00.0|||"
+   "Passed|2026-12-01 00:00:00.0|||",
+   "Passed|2026-12-01 00:00:00.0|2026-12-03 00:00:00.0|12/12/2026|"
   ]
  },
  "session_info": {
   "loksabha": 18,
   "session": 14,
-  "checked": "2026-12-15"
+  "checked": "2026-12-16"
  },
  "seen_debate_dates": [],
  "seen_rs_updates": [
@@ -401,5 +402,5 @@
    "off_seen": 0
   }
  },
- "last_msg_ts": 1797339607.976642
+ "last_msg_ts": 1797402261.3682184
 }
