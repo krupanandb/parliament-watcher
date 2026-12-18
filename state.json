@@ -3,7 +3,9 @@
  "seen_docs": [
   "Lok Sabha|2026-12-15|Bulletin-II|https://sansad.in/getFile/dms/fetch/250517c3-9c40-4a7b-b9ca-71a31fffb8f4?source=dsp2",
   "Lok Sabha|2026-12-17|Bulletin-II|https://sansad.in/getFile/dms/fetch/feaa64b8-ea95-4bb7-a684-37af7e73a274?source=dsp2",
-  "Rajya Sabha|2026-12-17|Bulletin Part-II|https://sansad.in/getFile/dms/fetch/42b650c0-3119-428d-b454-3eb6313cad92?source=dsp2rs"
+  "Lok Sabha|2026-12-18|Bulletin-II|https://sansad.in/getFile/dms/fetch/526491df-5dde-438b-ad55-e169c864c26e?source=dsp2",
+  "Rajya Sabha|2026-12-17|Bulletin Part-II|https://sansad.in/getFile/dms/fetch/42b650c0-3119-428d-b454-3eb6313cad92?source=dsp2rs",
+  "Rajya Sabha|2026-12-18|Bulletin Part-II|https://sansad.in/getFile/dms/fetch/9cc68e79-7a71-4180-9c01-82a639198071?source=dsp2rs"
  ],
  "bills": {
   "107/2026": [
@@ -191,6 +193,7 @@
  },
  "seen_debate_dates": [],
  "seen_rs_updates": [
+  "10812",
   "10811",
   "10810",
   "10809",
@@ -389,8 +392,7 @@
   "10598",
   "10597",
   "10596",
-  "10595",
-  "10594"
+  "10595"
  ],
  "live_status": {
   "Lok Sabha": {
@@ -402,5 +404,5 @@
    "off_seen": 0
   }
  },
- "last_msg_ts": 1797518997.2846212
+ "last_msg_ts": 1797603620.6692772
 }
