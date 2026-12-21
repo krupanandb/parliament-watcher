@@ -1,11 +1,21 @@
 {
- "sitting_alerted": "2026-08-13",
+ "sitting_alerted": "2026-12-21",
  "seen_docs": [
   "Lok Sabha|2026-12-15|Bulletin-II|https://sansad.in/getFile/dms/fetch/250517c3-9c40-4a7b-b9ca-71a31fffb8f4?source=dsp2",
   "Lok Sabha|2026-12-17|Bulletin-II|https://sansad.in/getFile/dms/fetch/feaa64b8-ea95-4bb7-a684-37af7e73a274?source=dsp2",
   "Lok Sabha|2026-12-18|Bulletin-II|https://sansad.in/getFile/dms/fetch/526491df-5dde-438b-ad55-e169c864c26e?source=dsp2",
+  "Lok Sabha|2026-12-21|List Of Business|https://sansad.in/getFile/dms/fetch/20a5bf58-723b-4868-98ee-7d50b2d179c3?source=dsp2",
+  "Lok Sabha|2026-12-21|Papers To Be Laid|https://sansad.in/getFile/dms/fetch/1f1fbd6f-ef60-4b5f-a457-a17e181f30cc?source=dsp2",
+  "Lok Sabha|2026-12-21|Questions List|https://sansad.in/getFile/dms/fetch/264810bd-4375-40dd-a4d3-a4538d6ce162?source=dsp2",
+  "Lok Sabha|2026-12-21|Revised List of Business|https://sansad.in/getFile/dms/fetch/0a885318-d4f6-40d7-91b9-52d2da50ccf8?source=dsp2",
   "Rajya Sabha|2026-12-17|Bulletin Part-II|https://sansad.in/getFile/dms/fetch/42b650c0-3119-428d-b454-3eb6313cad92?source=dsp2rs",
-  "Rajya Sabha|2026-12-18|Bulletin Part-II|https://sansad.in/getFile/dms/fetch/9cc68e79-7a71-4180-9c01-82a639198071?source=dsp2rs"
+  "Rajya Sabha|2026-12-18|Bulletin Part-II|https://sansad.in/getFile/dms/fetch/9cc68e79-7a71-4180-9c01-82a639198071?source=dsp2rs",
+  "Rajya Sabha|2026-12-21|List of Business|https://sansad.in/getFile/dms/fetch/e45af710-6aeb-4383-bfe0-856f0fd5b804?source=dsp2rs",
+  "Rajya Sabha|2026-12-21|Papers To Be Laid|https://sansad.in/getFile/UploadedFiles/TableOffice/TableLaid/Session_272/English_211226.pdf?source=rscms",
+  "Rajya Sabha|2026-12-21|Starred Questions|https://sansad.in/getFile/UploadedFiles/Questions/QuestionsList/272/English_20261221_SQ List 21 December 2026.pdf?source=rscms",
+  "Rajya Sabha|2026-12-21|Supplementary List of Business-1|https://sansad.in/getFile/dms/fetch/2fc05d47-af61-4ebd-a3e0-177932b79ba4?source=dsp2rs",
+  "Rajya Sabha|2026-12-21|Supplementary List of Business-2|https://sansad.in/getFile/dms/fetch/fbe6b9e6-75b7-479e-9712-bf44248dfc56?source=dsp2rs",
+  "Rajya Sabha|2026-12-21|Unstarred Questions|https://sansad.in/getFile/UploadedFiles/Questions/QuestionsList/272/English_20261221_UQ List 21 December 2026.pdf?source=rscms"
  ],
  "bills": {
   "107/2026": [
@@ -189,7 +199,7 @@
  "session_info": {
   "loksabha": 18,
   "session": 14,
-  "checked": "2026-12-20"
+  "checked": "2026-12-21"
  },
  "seen_debate_dates": [],
  "seen_rs_updates": [
@@ -404,5 +414,5 @@
    "off_seen": 0
   }
  },
- "last_msg_ts": 1797603620.6692772
+ "last_msg_ts": 1797840707.522735
 }
