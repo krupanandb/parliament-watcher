@@ -13,6 +13,7 @@
   "Lok Sabha|2026-12-22|Questions List|https://sansad.in/getFile/dms/fetch/d7519afc-2854-4900-bd02-d20f190b3105?source=dsp2",
   "Lok Sabha|2026-12-22|Revised List of Business|https://sansad.in/getFile/dms/fetch/1ac5a414-2bdc-4a37-a6a6-1293aca80611?source=dsp2",
   "Lok Sabha|2026-12-22|Supplementary List of Business-1|https://sansad.in/getFile/dms/fetch/ae8bbe2c-56f8-482c-a1b5-1b602c147533?source=dsp2",
+  "Lok Sabha|2026-12-23|Bulletin-II|https://sansad.in/getFile/dms/fetch/c6a4fdd7-623c-4f58-863c-e6a2e89dcadb?source=dsp2",
   "Lok Sabha|2026-12-23|List Of Business|https://sansad.in/getFile/dms/fetch/2f92907f-85e1-491d-8d7a-5806ff35c2cb?source=dsp2",
   "Lok Sabha|2026-12-23|Papers To Be Laid|https://sansad.in/getFile/dms/fetch/c7af6f3f-9110-4156-a1be-0ab21725da0c?source=dsp2",
   "Lok Sabha|2026-12-23|Questions List|https://sansad.in/getFile/dms/fetch/8d6f555e-8a70-4a43-8c44-45d661e8fad2?source=dsp2",
@@ -34,10 +35,13 @@
   "Rajya Sabha|2026-12-22|Supplementary List of Business-1|https://sansad.in/getFile/dms/fetch/3f9dd9ba-a3e5-4390-b03b-7f3095d430a9?source=dsp2rs",
   "Rajya Sabha|2026-12-22|Synopsis|https://sansad.in/getFile/UploadedFiles/Synopsis/SynopsisUpload/Session_272/English_221226.pdf?source=rscms",
   "Rajya Sabha|2026-12-22|Unstarred Questions|https://sansad.in/getFile/UploadedFiles/Questions/QuestionsList/272/English_20261222_UQCRC22.12.2026.pdf?source=rscms",
+  "Rajya Sabha|2026-12-23|Bulletin Part-II|https://sansad.in/getFile/dms/fetch/114f27bf-fcc6-43b5-921f-08ce4110d13f?source=dsp2rs",
   "Rajya Sabha|2026-12-23|List of Business|https://sansad.in/getFile/dms/fetch/da319308-948c-44ec-b833-33e4077d60c7?source=dsp2rs",
   "Rajya Sabha|2026-12-23|Papers To Be Laid|https://sansad.in/getFile/UploadedFiles/TableOffice/TableLaid/Session_272/English_231226.pdf?source=rscms",
+  "Rajya Sabha|2026-12-23|Revised List of Business|https://sansad.in/getFile/dms/fetch/744576cd-c8c6-4cd9-836a-4654dea650a3?source=dsp2rs",
   "Rajya Sabha|2026-12-23|Starred Questions|https://sansad.in/getFile/UploadedFiles/Questions/QuestionsList/272/English_20261223_SQ LIST 231226.pdf?source=rscms",
   "Rajya Sabha|2026-12-23|Supplementary List of Business-1|https://sansad.in/getFile/dms/fetch/75cf6f5c-4293-41b2-a7f8-d4d1517a1d23?source=dsp2rs",
+  "Rajya Sabha|2026-12-23|Synopsis|https://sansad.in/getFile/UploadedFiles/Synopsis/SynopsisUpload/Session_272/English_231226.pdf?source=rscms",
   "Rajya Sabha|2026-12-23|Unstarred Questions|https://sansad.in/getFile/UploadedFiles/Questions/QuestionsList/272/English_20261223_UQ list for 231226.pdf?source=rscms"
  ],
  "bills": {
@@ -456,5 +460,5 @@
    "off_seen": 0
   }
  },
- "last_msg_ts": 1798013212.0279267
+ "last_msg_ts": 1798040645.9601884
 }
