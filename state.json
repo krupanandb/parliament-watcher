@@ -47,6 +47,8 @@
   "Rajya Sabha|2026-12-23|Supplementary List of Business-1|https://sansad.in/getFile/dms/fetch/75cf6f5c-4293-41b2-a7f8-d4d1517a1d23?source=dsp2rs",
   "Rajya Sabha|2026-12-23|Synopsis|https://sansad.in/getFile/UploadedFiles/Synopsis/SynopsisUpload/Session_272/English_231226.pdf?source=rscms",
   "Rajya Sabha|2026-12-23|Unstarred Questions|https://sansad.in/getFile/UploadedFiles/Questions/QuestionsList/272/English_20261223_UQ list for 231226.pdf?source=rscms",
+  "Rajya Sabha|2026-12-24|Bulletin Part-II|https://sansad.in/getFile/dms/fetch/d63b23c1-5861-4142-938b-d38832cfdc69?source=dsp2rs",
+  "Rajya Sabha|2026-12-24|Bulletin Part-I|https://sansad.in/getFile/dms/fetch/b1a65985-14df-429d-aab1-172ad9695389?source=dsp2rs",
   "Rajya Sabha|2026-12-24|List of Business|https://sansad.in/getFile/dms/fetch/cafed0c2-9892-47ce-a443-2175384d5fe0?source=dsp2rs",
   "Rajya Sabha|2026-12-24|Papers To Be Laid|https://sansad.in/getFile/UploadedFiles/TableOffice/TableLaid/Session_272/English_241226.pdf?source=rscms",
   "Rajya Sabha|2026-12-24|Revised List of Business|https://sansad.in/getFile/dms/fetch/5b4da679-cfb4-477d-b24d-ab450b2a07c2?source=dsp2rs",
@@ -232,16 +234,20 @@
    "Passed|2026-12-01 00:00:00.0|2026-12-03 00:00:00.0|12/12/2026|"
   ],
   "163/2026": [
-   "Pending||||"
+   "Pending||||",
+   "Passed|2026-12-24 00:00:00.0|||"
   ],
   "164/2026": [
-   "Pending||||"
+   "Pending||||",
+   "Passed|2026-12-24 00:00:00.0|||"
   ],
   "165/2026": [
-   "Pending||||"
+   "Pending||||",
+   "Passed|2026-12-24 00:00:00.0|||"
   ],
   "C/2026": [
-   "Pending||||"
+   "Pending||||",
+   "Passed|2026-12-23 00:00:00.0|||"
   ],
   "CI/2026": [
    "Pending||||"
@@ -261,6 +267,7 @@
  },
  "seen_debate_dates": [],
  "seen_rs_updates": [
+  "10817",
   "10816",
   "10814",
   "10813",
@@ -459,8 +466,7 @@
   "10602",
   "10601",
   "10600",
-  "10599",
-  "10598"
+  "10599"
  ],
  "live_status": {
   "Lok Sabha": {
@@ -472,5 +478,5 @@
    "off_seen": 0
   }
  },
- "last_msg_ts": 1798099515.7147403
+ "last_msg_ts": 1798126697.8559234
 }
