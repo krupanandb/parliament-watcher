@@ -1,7 +1,6 @@
 {
- "sitting_alerted": "2026-12-24",
+ "sitting_alerted": "2026-12-25",
  "seen_docs": [
-  "Lok Sabha|2026-12-17|Bulletin-II|https://sansad.in/getFile/dms/fetch/feaa64b8-ea95-4bb7-a684-37af7e73a274?source=dsp2",
   "Lok Sabha|2026-12-18|Bulletin-II|https://sansad.in/getFile/dms/fetch/526491df-5dde-438b-ad55-e169c864c26e?source=dsp2",
   "Lok Sabha|2026-12-21|List Of Business|https://sansad.in/getFile/dms/fetch/20a5bf58-723b-4868-98ee-7d50b2d179c3?source=dsp2",
   "Lok Sabha|2026-12-21|Papers To Be Laid|https://sansad.in/getFile/dms/fetch/1f1fbd6f-ef60-4b5f-a457-a17e181f30cc?source=dsp2",
@@ -22,7 +21,6 @@
   "Lok Sabha|2026-12-24|Papers To Be Laid|https://sansad.in/getFile/dms/fetch/332b8e2a-336d-43c8-b5d8-34a5afda01a6?source=dsp2",
   "Lok Sabha|2026-12-24|Questions List|https://sansad.in/getFile/dms/fetch/f2e865b3-9541-4a41-8451-b59661398846?source=dsp2",
   "Lok Sabha|2026-12-24|Revised List of Business|https://sansad.in/getFile/dms/fetch/b7e56139-b73a-41f4-8cb6-918d4d36d297?source=dsp2",
-  "Rajya Sabha|2026-12-17|Bulletin Part-II|https://sansad.in/getFile/dms/fetch/42b650c0-3119-428d-b454-3eb6313cad92?source=dsp2rs",
   "Rajya Sabha|2026-12-18|Bulletin Part-II|https://sansad.in/getFile/dms/fetch/9cc68e79-7a71-4180-9c01-82a639198071?source=dsp2rs",
   "Rajya Sabha|2026-12-21|List of Business|https://sansad.in/getFile/dms/fetch/e45af710-6aeb-4383-bfe0-856f0fd5b804?source=dsp2rs",
   "Rajya Sabha|2026-12-21|Papers To Be Laid|https://sansad.in/getFile/UploadedFiles/TableOffice/TableLaid/Session_272/English_211226.pdf?source=rscms",
@@ -263,7 +261,7 @@
  "session_info": {
   "loksabha": 18,
   "session": 14,
-  "checked": "2026-12-24"
+  "checked": "2026-12-25"
  },
  "seen_debate_dates": [],
  "seen_rs_updates": [
@@ -478,5 +476,5 @@
    "off_seen": 0
   }
  },
- "last_msg_ts": 1798126697.8559234
+ "last_msg_ts": 1798187016.3644986
 }
