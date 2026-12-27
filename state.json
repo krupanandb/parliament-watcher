@@ -1,5 +1,5 @@
 {
- "sitting_alerted": "2026-12-26",
+ "sitting_alerted": "2026-12-27",
  "seen_docs": [
   "Lok Sabha|2026-12-21|List Of Business|https://sansad.in/getFile/dms/fetch/20a5bf58-723b-4868-98ee-7d50b2d179c3?source=dsp2",
   "Lok Sabha|2026-12-21|Papers To Be Laid|https://sansad.in/getFile/dms/fetch/1f1fbd6f-ef60-4b5f-a457-a17e181f30cc?source=dsp2",
@@ -259,7 +259,7 @@
  "session_info": {
   "loksabha": 18,
   "session": 14,
-  "checked": "2026-12-26"
+  "checked": "2026-12-27"
  },
  "seen_debate_dates": [],
  "seen_rs_updates": [
@@ -474,5 +474,5 @@
    "off_seen": 0
   }
  },
- "last_msg_ts": 1798271985.6968653
+ "last_msg_ts": 1798358403.5782714
 }
