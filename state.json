@@ -1,10 +1,6 @@
 {
- "sitting_alerted": "2026-12-27",
+ "sitting_alerted": "2026-12-29",
  "seen_docs": [
-  "Lok Sabha|2026-12-21|List Of Business|https://sansad.in/getFile/dms/fetch/20a5bf58-723b-4868-98ee-7d50b2d179c3?source=dsp2",
-  "Lok Sabha|2026-12-21|Papers To Be Laid|https://sansad.in/getFile/dms/fetch/1f1fbd6f-ef60-4b5f-a457-a17e181f30cc?source=dsp2",
-  "Lok Sabha|2026-12-21|Questions List|https://sansad.in/getFile/dms/fetch/264810bd-4375-40dd-a4d3-a4538d6ce162?source=dsp2",
-  "Lok Sabha|2026-12-21|Revised List of Business|https://sansad.in/getFile/dms/fetch/0a885318-d4f6-40d7-91b9-52d2da50ccf8?source=dsp2",
   "Lok Sabha|2026-12-22|Bulletin-II|https://sansad.in/getFile/dms/fetch/9faba6fe-d516-4806-9498-d9bd7d7da453?source=dsp2",
   "Lok Sabha|2026-12-22|List Of Business|https://sansad.in/getFile/dms/fetch/ae210dbf-4806-4290-b470-722d939cee80?source=dsp2",
   "Lok Sabha|2026-12-22|Papers To Be Laid|https://sansad.in/getFile/dms/fetch/56dd6639-ee9a-4360-9d6a-c608df817439?source=dsp2",
@@ -20,12 +16,10 @@
   "Lok Sabha|2026-12-24|Papers To Be Laid|https://sansad.in/getFile/dms/fetch/332b8e2a-336d-43c8-b5d8-34a5afda01a6?source=dsp2",
   "Lok Sabha|2026-12-24|Questions List|https://sansad.in/getFile/dms/fetch/f2e865b3-9541-4a41-8451-b59661398846?source=dsp2",
   "Lok Sabha|2026-12-24|Revised List of Business|https://sansad.in/getFile/dms/fetch/b7e56139-b73a-41f4-8cb6-918d4d36d297?source=dsp2",
-  "Rajya Sabha|2026-12-21|List of Business|https://sansad.in/getFile/dms/fetch/e45af710-6aeb-4383-bfe0-856f0fd5b804?source=dsp2rs",
-  "Rajya Sabha|2026-12-21|Papers To Be Laid|https://sansad.in/getFile/UploadedFiles/TableOffice/TableLaid/Session_272/English_211226.pdf?source=rscms",
-  "Rajya Sabha|2026-12-21|Starred Questions|https://sansad.in/getFile/UploadedFiles/Questions/QuestionsList/272/English_20261221_SQ List 21 December 2026.pdf?source=rscms",
-  "Rajya Sabha|2026-12-21|Supplementary List of Business-1|https://sansad.in/getFile/dms/fetch/2fc05d47-af61-4ebd-a3e0-177932b79ba4?source=dsp2rs",
-  "Rajya Sabha|2026-12-21|Supplementary List of Business-2|https://sansad.in/getFile/dms/fetch/fbe6b9e6-75b7-479e-9712-bf44248dfc56?source=dsp2rs",
-  "Rajya Sabha|2026-12-21|Unstarred Questions|https://sansad.in/getFile/UploadedFiles/Questions/QuestionsList/272/English_20261221_UQ List 21 December 2026.pdf?source=rscms",
+  "Lok Sabha|2026-12-29|List Of Business|https://sansad.in/getFile/dms/fetch/e77425b5-27b8-4ddd-8a29-e067eb68e1d5?source=dsp2",
+  "Lok Sabha|2026-12-29|Papers To Be Laid|https://sansad.in/getFile/dms/fetch/6741859a-2c08-4126-9c64-a2db41a8e406?source=dsp2",
+  "Lok Sabha|2026-12-29|Questions List|https://sansad.in/getFile/dms/fetch/da5c573e-40fe-478c-8d2d-5309274010a5?source=dsp2",
+  "Lok Sabha|2026-12-29|Revised List of Business|https://sansad.in/getFile/dms/fetch/c1008d15-27ae-4997-823d-c992119d7097?source=dsp2",
   "Rajya Sabha|2026-12-22|Bulletin Part-II|https://sansad.in/getFile/dms/fetch/8be39b05-bafe-460a-8796-bfd332780031?source=dsp2rs",
   "Rajya Sabha|2026-12-22|Bulletin Part-I|https://sansad.in/getFile/dms/fetch/9cf6e6e7-8cd8-4948-9007-b2e826d814bb?source=dsp2rs",
   "Rajya Sabha|2026-12-22|List of Business|https://sansad.in/getFile/dms/fetch/bc648309-bca0-470e-a11d-1ac02a065a13?source=dsp2rs",
@@ -49,7 +43,12 @@
   "Rajya Sabha|2026-12-24|Papers To Be Laid|https://sansad.in/getFile/UploadedFiles/TableOffice/TableLaid/Session_272/English_241226.pdf?source=rscms",
   "Rajya Sabha|2026-12-24|Revised List of Business|https://sansad.in/getFile/dms/fetch/5b4da679-cfb4-477d-b24d-ab450b2a07c2?source=dsp2rs",
   "Rajya Sabha|2026-12-24|Starred Questions|https://sansad.in/getFile/UploadedFiles/Questions/QuestionsList/272/English_20261224_SQ 24122026.pdf?source=rscms",
-  "Rajya Sabha|2026-12-24|Unstarred Questions|https://sansad.in/getFile/UploadedFiles/Questions/QuestionsList/272/English_20261224_UQ 24.12.2026.pdf?source=rscms"
+  "Rajya Sabha|2026-12-24|Unstarred Questions|https://sansad.in/getFile/UploadedFiles/Questions/QuestionsList/272/English_20261224_UQ 24.12.2026.pdf?source=rscms",
+  "Rajya Sabha|2026-12-29|List of Business|https://sansad.in/getFile/dms/fetch/4b23cbd7-167a-4169-a470-b1c317941ab5?source=dsp2rs",
+  "Rajya Sabha|2026-12-29|Papers To Be Laid|https://sansad.in/getFile/UploadedFiles/TableOffice/TableLaid/Session_272/English_291226.pdf?source=rscms",
+  "Rajya Sabha|2026-12-29|Revised List of Business|https://sansad.in/getFile/dms/fetch/9c18616d-9424-4be7-8674-ac6615fcffd1?source=dsp2rs",
+  "Rajya Sabha|2026-12-29|Starred Questions|https://sansad.in/getFile/UploadedFiles/Questions/QuestionsList/272/English_20261229_SQ 29.12.2026.pdf?source=rscms",
+  "Rajya Sabha|2026-12-29|Unstarred Questions|https://sansad.in/getFile/UploadedFiles/Questions/QuestionsList/272/English_20261229_UQ 29.12.2026.pdf?source=rscms"
  ],
  "bills": {
   "107/2026": [
@@ -231,38 +230,66 @@
   ],
   "163/2026": [
    "Pending||||",
-   "Passed|2026-12-24 00:00:00.0|||"
+   "Passed|2026-12-24 00:00:00.0|||",
+   "Passed|2026-12-24 00:00:00.0|2026-12-28 00:00:00.0||"
   ],
   "164/2026": [
    "Pending||||",
-   "Passed|2026-12-24 00:00:00.0|||"
+   "Passed|2026-12-24 00:00:00.0|||",
+   "Passed|2026-12-24 00:00:00.0|2026-12-28 00:00:00.0||"
   ],
   "165/2026": [
    "Pending||||",
-   "Passed|2026-12-24 00:00:00.0|||"
+   "Passed|2026-12-24 00:00:00.0|||",
+   "Passed|2026-12-24 00:00:00.0|2026-12-28 00:00:00.0||"
   ],
   "C/2026": [
    "Pending||||",
-   "Passed|2026-12-23 00:00:00.0|||"
+   "Passed|2026-12-23 00:00:00.0|||",
+   "Passed|2026-12-23 00:00:00.0|2026-12-22 00:00:00.0||"
   ],
   "CI/2026": [
-   "Pending||||"
+   "Pending||||",
+   "Passed||2023-12-23 00:00:00.0||"
   ],
   "170/2026": [
    "|2026-12-22 00:00:00.0|||",
-   "Passed|2026-12-22 00:00:00.0|||"
+   "Passed|2026-12-22 00:00:00.0|||",
+   "Passed|2026-12-22 00:00:00.0|2026-12-23 00:00:00.0||"
   ],
   "167/2026": [
+   "Pending||||"
+  ],
+  "183/2026": [
+   "Pending||||"
+  ],
+  "184/2026": [
+   "Pending||||"
+  ],
+  "185/2026": [
+   "Pending||||"
+  ],
+  "CIX/2026": [
+   "Pending||||"
+  ],
+  "CVI/2026": [
+   "Passed||2026-12-28 00:00:00.0||"
+  ],
+  "CVII/2026": [
+   "Pending||||"
+  ],
+  "CVIII/2026": [
    "Pending||||"
   ]
  },
  "session_info": {
   "loksabha": 18,
   "session": 14,
-  "checked": "2026-12-27"
+  "checked": "2026-12-29"
  },
  "seen_debate_dates": [],
  "seen_rs_updates": [
+  "10818",
   "10817",
   "10816",
   "10814",
@@ -461,8 +488,7 @@
   "10603",
   "10602",
   "10601",
-  "10600",
-  "10599"
+  "10600"
  ],
  "live_status": {
   "Lok Sabha": {
@@ -474,5 +500,5 @@
    "off_seen": 0
   }
  },
- "last_msg_ts": 1798358403.5782714
+ "last_msg_ts": 1798534735.1380024
 }
